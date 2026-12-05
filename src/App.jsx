@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <div style={{ maxWidth: 400, margin: "40px auto", fontFamily: "Arial" }}>
-      <h1>ToDoList</h1>
+      <h1>Mi Lista de Tareas</h1>
       <input
         value={texto}
         onChange={(e) => setTexto(e.target.value)}
